@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tính tiền điện</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+  <main class="wrap">
+    <h1>Tính tiền điện</h1>
+    <p>Viết hàm tính tiền điện theo biểu giá bậc thang: nhập số kWh tiêu thụ, chương trình trả về số tiền phải thanh toán theo các mức giá tương ứng cho từng bậc.</p>
+    <form id="elecForm" class="card">
+      <label>Số kWh sử dụng <input id="kwh" type="number" min="0" value="0"></label>
+      <div class="actions">
+        <button type="button" id="calcElec">Tính tiền điện</button>
+        <button type="reset" id="reset2">Làm lại</button>
+      </div>
+    </form>
+
+    <div id="result2" class="result hidden" aria-live="polite"></div>
+
+    <p><a href="index.html">← Về trang chính</a></p>
+    <script src="js/electricity.js"></script>
+  </main>
+</body>
+</html>

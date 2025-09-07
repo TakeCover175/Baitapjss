@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kiểm tra tuyển sinh</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+  <main class="wrap">
+    <h1>Kiểm tra tuyển sinh</h1>
+    <p>Hãy xây dựng chương trình xác định thí sinh đậu hay rớt theo yêu cầu sau: nếu bất kỳ môn nào đạt 0 điểm thì thí sinh sẽ bị loại ngay; ngược lại, tổng điểm được tính bằng tổng 3 môn cộng điểm khu vực và điểm ưu tiên; so sánh tổng này với điểm chuẩn để đưa ra kết luận.</p>
+
+    <form id="admissionForm" class="card">
+      <label>Chọn khu vực
+        <select id="area">
+          <option value="0">-- Chọn --</option>
+          <option value="2">A (+2)</option>
+          <option value="1">B (+1)</option>
+          <option value="0.5">C (+0.5)</option>
+        </select>
+      </label>
+
+      <label>Chọn đối tượng
+        <select id="target">
+          <option value="0">-- Chọn --</option>
+          <option value="2">1 (+2)</option>
+          <option value="1">2 (+1)</option>
+          <option value="0.5">3 (+0.5)</option>
+        </select>
+      </label>
+
+      <label>Điểm môn 1 <input id="m1" type="number" min="0" max="10" step="0.1" value="0"></label>
+      <label>Điểm môn 2 <input id="m2" type="number" min="0" max="10" step="0.1" value="0"></label>
+      <label>Điểm môn 3 <input id="m3" type="number" min="0" max="10" step="0.1" value="0"></label>
+
+      <label>Điểm chuẩn <input id="cutoff" type="number" min="0" max="30" step="0.1" value="20"></label>
+
+      <div class="actions">
+        <button type="button" id="checkPass">Kiểm tra</button>
+        <button type="reset" id="reset1">Làm lại</button>
+      </div>
+    </form>
+
+    <div id="result1" class="result hidden" aria-live="polite"></div>
+
+    <p><a href="index.html">← Về trang chính</a></p>
+    <script src="js/admission.js"></script>
+  </main>
+</body>
+</html>

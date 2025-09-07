@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tính thuế thu nhập cá nhân</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+  <main class="wrap">
+    <h1>Tính thuế thu nhập cá nhân</h1>
+    <p>Hướng dẫn: Tổng thu nhập chịu thuế = Tổng thu nhập năm − 4.000.000 VND − (Số người phụ thuộc × 1.600.000 VND). Từ giá trị này, áp dụng mức thuế tương ứng để tính số tiền thuế phải nộp.</p>
+
+    <form id="taxForm" class="card">
+      <label>Họ và tên <input id="fullname" type="text" placeholder="Nguyễn Văn A" required></label>
+      <label>Tổng thu nhập năm (VND) <input id="income" type="number" min="0" value="120000000"></label>
+      <label>Số người phụ thuộc <input id="dependents" type="number" min="0" value="0"></label>
+      <div class="actions">
+        <button type="button" id="calcTax">Tính thuế</button>
+        <button type="reset" id="reset3">Làm lại</button>
+      </div>
+    </form>
+
+    <div id="result3" class="result hidden" aria-live="polite"></div>
+
+    <p><a href="index.html">← Về trang chính</a></p>
+    <script src="js/tax.js"></script>
+  </main>
+</body>
+</html>

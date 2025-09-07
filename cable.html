@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Tính tiền cáp</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>Tính tiền cáp</h1>
+      <p>
+        Yêu cầu: Tính tổng tiền cáp cho khách hàng cá nhân và doanh nghiệp. Với
+        doanh nghiệp, nếu số kết nối vượt quá 10 thì các kết nối dư sẽ bị tính
+        thêm phí theo từng kết nối; các mức phí và cách cộng theo đề.
+      </p>
+
+      <form id="cableForm" class="card">
+        <label
+          >Mã khách hàng <input id="customerId" type="text" value="KH001"
+        /></label>
+        <label
+          >Loại khách hàng
+          <select id="customerType">
+            <option value="residential">Nhà dân</option>
+            <option value="business">Doanh nghiệp</option>
+          </select>
+        </label>
+        <label id="connectionsLabel"
+          >Số kết nối <input id="connections" type="number" min="0" value="0"
+        /></label>
+        <label
+          >Số kênh cao cấp
+          <input id="premiumChannels" type="number" min="0" value="0"
+        /></label>
+
+        <div class="actions">
+          <button type="button" id="calcCable">Tính tiền</button>
+          <button type="reset" id="reset4">Làm lại</button>
+        </div>
+      </form>
+
+      <div id="result4" class="result hidden" aria-live="polite"></div>
+
+      <p><a href="index.html">← Về trang chính</a></p>
+      <script src="js/cable.js"></script>
+    </main>
+  </body>
+</html>
